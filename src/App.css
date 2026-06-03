@@ -1,0 +1,105 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #f5f5f5;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #fc4c02;
+}
+
+.token-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.token-row input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.token-row input:focus {
+  border-color: #fc4c02;
+}
+
+.token-row button {
+  padding: 10px 20px;
+  background: #fc4c02;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.token-row button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #c0392b;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.empty {
+  color: #888;
+}
+
+.activity-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.activity-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px 18px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.activity-name {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.activity-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 0.875rem;
+  color: #555;
+  align-items: center;
+}
+
+.tag {
+  background: #fff3ee;
+  color: #fc4c02;
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-weight: 500;
+  font-size: 0.8rem;
+}
